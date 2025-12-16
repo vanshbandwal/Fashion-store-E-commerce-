@@ -14,7 +14,7 @@ const Navbar = () => {
     <div className='navbar'>
       <div className='nav-logo'>
         <img src={logo} alt="logo" />
-        <p>SHOPPER</p>
+        <p>Loomverse</p>
       </div>
       <ul className="nav-menu">
         <li onClick={()=>{setunderline("Shop")}}><Link to='/' style={{textDecoration:'none'}}>Shop</Link>{underline === "Shop" ? <hr/>: null}</li>

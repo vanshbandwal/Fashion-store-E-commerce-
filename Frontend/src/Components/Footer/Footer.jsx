@@ -10,7 +10,7 @@ const Footer = () => {
     <div className='footer'>
         <div className="footer_logo">
             <img src={footer_logo} alt="" />
-            <p>SHOPPER</p>
+            <p>Loomverse</p>
         </div>
         <ul className='footer-link'>
             <li>Company</li>
